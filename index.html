@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Government Job Notifications — Links Register</title>
+  <meta name="description" content="A quick-access register of official government job notification portals." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="masthead-title-block">
+          <p class="eyebrow">Links Register</p>
+          <h1>Government Job Notifications</h1>
+          <p class="sub">One page, every official portal — organised, searchable, always at hand.</p>
+        </div>
+
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <circle class="seal-core" cx="50" cy="50" r="44" />
+            <circle class="seal-core-dash" cx="50" cy="50" r="37" />
+            <path id="ringTop" d="M 12,50 A 38,38 0 1,1 88,50" fill="none" />
+            <path id="ringBottom" d="M 88,52 A 38,38 0 1,1 12,52" fill="none" />
+            <text class="seal-ring-text">
+              <textPath href="#ringTop" startOffset="50%" text-anchor="middle">OFFICIAL LINKS REGISTER</textPath>
+            </text>
+            <text class="seal-label" x="50" y="46" text-anchor="middle">UPDATED</text>
+            <text class="seal-date" id="stamp-date" x="50" y="58" text-anchor="middle">--</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="masthead-meta">
+        <span><strong id="category-count">0</strong> categories</span>
+        <span><strong id="total-count">0</strong> links on file</span>
+      </div>
+    </header>
+
+    <div class="search-row">
+      <label for="search">Search the register</label>
+      <input type="text" id="search" placeholder="Search by department, exam or keyword…" autocomplete="off" />
+    </div>
+
+    <main id="register"></main>
+
+    <footer class="foot">
+      <span>Personal reference page · not an official government website</span>
+      <span>Edit <code>js/data.js</code> to update links</span>
+    </footer>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
