@@ -99,4 +99,13 @@ const LINKS = [
       { name: "Employment News", url: "https://employmentnews.gov.in" },
     ],
   },
+  {
+    code: "09",
+    title: "West Bengal Jobs",
+    note: "Health related recruitment",
+    entries: [
+      { name: "West Bengal Health Recruitment Board ", url: "https://www.hrb.wb.gov.in/notice" },
+      { name: "Employment News", url: "https://employmentnews.gov.in" },
+    ],
+  },
 ];
